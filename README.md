@@ -32,20 +32,20 @@ To remove it, untick **Start with Windows**, choose **Quit Notch**, and delete t
 |---|---|
 | Click the notch, or `Ctrl+Alt+N` | open or close it |
 | `Ctrl+Alt+C` | save the last minute as a clip |
-| Say **"notch clip it"** | save a clip, hands-free |
+| Say **"notch clip it"** | save a clip, hands-free (at most once a minute) |
 | Right-click the notch | settings, clips folder, start with Windows, quit |
 
 Clips are MP4 files at up to 60 fps, saved in `Videos\Notch Clips`.
 
 ## Clips and privacy
 
-- **Clips contain your main screen and Discord's sound only.** Games, music and other apps are not recorded. Discord has to be the desktop app, not the browser version.
+- **You choose the sound in clips.** *Discord only* records the people you're with, evened out so quiet friends can be heard, and leaves out games, music and other apps. It needs the Discord desktop app, not the browser version. *Everything I hear* records all apps. Switch any time by right-clicking the notch.
 - **Your microphone is never recorded.** If the voice trigger is on, the microphone is open so Windows' built-in offline speech engine can listen for the phrase. The sound is not stored or sent anywhere.
 - **The last minute lives in memory** and reaches your disk only when you save a clip.
 - **No network access.** The app doesn't send anything anywhere.
-- A small log (`%TEMP%\notch.log`) holds errors, the name of the microphone in use, and matches or near misses for the voice phrase. Never other speech.
+- A small log (`%TEMP%\notch.log`) holds errors, the name of the microphone in use, matches or near misses for the voice phrase, and how loud each clip's sound was. Never other speech.
 
-If you share clips, ask the people in the call first: their voices are in them.
+If you share clips, ask the people in the call first: their voices may be in them.
 
 On first start, Notch asks whether to turn clips and the voice trigger on. Both are off until you tick them, and you can switch them later from the right-click menu. With clips off, neither the screen nor the microphone is used.
 
@@ -54,7 +54,7 @@ On first start, Notch asks whether to turn clips and the voice trigger on. Both 
 - Windows "N" editions need Microsoft's free Media Feature Pack.
 - For the voice trigger: Windows' English (US) speech recognition.
 
-A headset counts as connected when it is your default output and Windows knows it's a headset or headphones. Many wireless brands use their own private way of reporting battery, so each needs its own support. If yours only says "Connected", or you own a device from the untested rows, [open an issue](https://github.com/jughead-z/notch/issues) and say which one.
+A headset counts as connected when it is your default output and Windows knows it's a headset or headphones. Many wireless brands use their own private way of reporting battery, so each needs its own support. If yours only says "Connected", [open an issue](https://github.com/jughead-z/notch/issues) and say which one.
 
 ## Known limits
 
@@ -62,3 +62,4 @@ A headset counts as connected when it is your default output and Windows knows i
 - The voice trigger can miss you or go off by mistake now and then, especially with an accent or noise.
 - Protected video, such as some streaming services, may be black in clips.
 - Join sounds, notifications and streams from Discord are recorded along with the voices.
+- *Everything I hear* follows Windows' default outputs. An app set to play somewhere else, other than Discord, is left out.
