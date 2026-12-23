@@ -54,17 +54,6 @@ On first start, Notch asks whether to turn clips and the voice trigger on. Both 
 - Windows "N" editions need Microsoft's free Media Feature Pack.
 - For the voice trigger: Windows' English (US) speech recognition.
 
-## Mouse and headset detection
-
-Notch looks for a mouse and a headset by itself. There is nothing to set up.
-
-| Device | What you see |
-|---|---|
-| HyperX Cloud III S Wireless, Attack Shark mice with a 2.4 GHz dongle (`1d57:fa60`) | battery level, tested on real hardware |
-| Bluetooth mice and headsets that report their battery to Windows | battery level, not yet tested on real hardware |
-| Logitech wireless mice and headsets (HID++ 2.0) | battery level, not yet tested on real hardware |
-| Anything else | "Connected" |
-
 A headset counts as connected when it is your default output and Windows knows it's a headset or headphones. Many wireless brands use their own private way of reporting battery, so each needs its own support. If yours only says "Connected", or you own a device from the untested rows, [open an issue](https://github.com/jughead-z/notch/issues) and say which one.
 
 ## Known limits
@@ -73,7 +62,3 @@ A headset counts as connected when it is your default output and Windows knows i
 - The voice trigger can miss you or go off by mistake now and then, especially with an accent or noise.
 - Protected video, such as some streaming services, may be black in clips.
 - Join sounds, notifications and streams from Discord are recorded along with the voices.
-
-## Credits
-
-The battery protocols were documented by the HyperHeadset and Attack-Shark-Battery-KDE projects.
