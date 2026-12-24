@@ -74,7 +74,7 @@ A headset counts as connected when it is your default output and Windows knows i
 ## Known limits
 
 - Memory use is roughly 200 MB while clips are on, mostly the recorded minute and the graphics driver. It's about 60 MB with clips off.
-- The voice trigger is strict, so that ordinary talk doesn't save clips. It can miss you, especially with an accent, with noise, or in the middle of a sentence.
+- The voice trigger is strict, so that talk and laughter don't save clips. It can miss you, especially with an accent, with noise, or in the middle of a sentence. If it keeps missing you, right-click the notch and pick **Voice trigger > Relaxed**, which clips by mistake more often.
 - Gmail, YouTube, calendar, DeepSeek, Plausible, DataFast and Dub are new and haven't been tested with real accounts yet.
 - Protected video, such as some streaming services, may be black in clips.
 - Join sounds, notifications and streams from Discord are recorded along with the voices.
