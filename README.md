@@ -1,8 +1,10 @@
 # Notch
 
-A Mac-style notch for Windows. It sits at the top of your screen, shows the time and what's playing, and opens when you click it. One small native app, written in Rust.
+A Mac-style notch for Windows, with a glass bar to match. The notch sits at the top of your screen, shows the time and what's playing, and opens when you click it. One small native app, written in Rust.
 
 ![The notch, closed](docs/closed.png)
+
+![The bottom bar with its Start menu and sound mixer open, with example apps](docs/bar.jpg)
 
 ![Widgets in the open notch: home, GitHub, Claude limits and screen time, with example data](docs/widgets.png)
 
@@ -14,7 +16,9 @@ A Mac-style notch for Windows. It sits at the top of your screen, shows the time
 - **Clock and date.**
 - **One-minute clips:** saves the last minute of your main screen, even if you weren't "recording".
 - **Widgets:** timers, to-dos, calendar, app search, AI limits, GitHub and more, in small tabs.
-- **Works over games:** in fullscreen it stays small and clicks go straight through it. Exclusive fullscreen games may hide it; borderless works best.
+- **A new bottom bar, if you want it:** floating glass pills in place of the Windows taskbar, with its own Start menu.
+- **Sound mixer:** a volume slider and mute button for each app, so you can turn the game down and keep your friends loud.
+- **Out of the way in games:** the notch hides in fullscreen games, and clips keep working. You can also keep it on top.
 
 ## Download
 
@@ -37,6 +41,20 @@ To remove it, first disconnect any services you connected (the **X** on their pa
 | Right-click the notch | settings, clips folder, start with Windows, quit |
 
 Clips are MP4 files at up to 60 fps, saved in `Videos\Notch Clips`.
+
+## The bottom bar
+
+Right-click the notch and pick **Notch and bar > New bar instead of Windows' one**. It's off until you do.
+
+| Do this | To |
+|---|---|
+| Click the Start button | see all your apps, or type to search. It also does sums (`48 * 12`) and units (`5 km to miles`) |
+| Click the speaker | open the sound mixer: drag a slider, scroll on it, or click an app's icon to mute it |
+| Click the small arrow | see the small icons of apps in the background |
+| Right-click an app | pin it, move it, or close its windows |
+| Right-click an empty spot on the bar | choose whether apps fill the whole screen or stop above the bar, or turn the bar off |
+
+The bar takes the color of your current song. The Windows taskbar comes back when you turn the bar off or quit Notch.
 
 ## Widgets
 
@@ -66,6 +84,7 @@ On first start, Notch asks whether to turn clips and the voice trigger on. Both 
 
 ## Known limits
 
+- The bottom bar shows on your main screen.
 - Memory use is roughly 200 MB while clips are on, mostly the recorded minute and the graphics driver. It's about 60 MB with clips off.
 - The voice trigger is strict, so that talk and laughter don't save clips. It can miss you, especially with an accent, with noise, or in the middle of a sentence. If it keeps missing you, right-click the notch and pick **Voice trigger > Relaxed**, which clips by mistake more often.
 - Gmail, YouTube, calendar, DeepSeek, Plausible, DataFast and Dub are new, so expect a few rough edges.
