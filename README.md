@@ -10,7 +10,7 @@ A Mac-style notch for Windows. It sits at the top of your screen, shows the time
 
 - **Now playing:** title, artist, cover, progress, and previous / play / next. Works with any app that shows up in Windows' own media controls, such as Spotify or YouTube in a browser.
 - **Color that follows the cover** of the current song.
-- **Mouse and headset**, found automatically, with battery level where the device shares it and a warning when it gets low.
+- **Mouse and headset** at a glance, found automatically.
 - **Clock and date.**
 - **One-minute clips:** saves the last minute of your main screen, even if you weren't "recording".
 - **Widgets:** timers, to-dos, calendar, app search, AI limits, GitHub and more, in small tabs.
@@ -53,7 +53,7 @@ Open the notch and pick a tab. Right-click it and open **Widgets** to hide the o
 
 ## Clips and privacy
 
-- **You choose the sound in clips.** *Discord only* records the people you're with, evened out so quiet friends can be heard, and leaves out games, music and other apps. It needs the Discord desktop app, not the browser version. *Everything I hear* records all apps. Switch any time by right-clicking the notch.
+- **You choose the sound in clips.** *Discord only* records the people you're with, evened out so quiet friends can be heard, and leaves out games, music and other apps. It works with the Discord desktop app. *Everything I hear* records all apps. Switch any time by right-clicking the notch.
 - **Your microphone is never recorded.** If the voice trigger is on, the microphone is open so Windows' built-in offline speech engine can listen for the phrase. The sound is not stored or sent anywhere.
 - **The last minute lives in memory** and reaches your disk only when you save a clip.
 - **Offline until you connect something.** Widgets that use the internet (currency, calendar, GitHub, Gmail, YouTube, DeepSeek, Plausible, DataFast, Dub) are off at first. Each one contacts only its own service, and only while the notch is open on a page that shows it. Your keys are kept in Windows Credential Manager.
@@ -64,18 +64,11 @@ If you share clips, ask the people in the call first: their voices may be in the
 
 On first start, Notch asks whether to turn clips and the voice trigger on. Both are off until you tick them, and you can switch them later from the right-click menu. With clips off, neither the screen nor the microphone is used.
 
-## Requirements
-
-- Windows "N" editions need Microsoft's free Media Feature Pack.
-- For the voice trigger: Windows' English (US) speech recognition.
-
-A headset counts as connected when it is your default output and Windows knows it's a headset or headphones. Many wireless brands use their own private way of reporting battery, so each needs its own support. If yours only says "Connected", [open an issue](https://github.com/jughead-z/notch/issues) and say which one.
-
 ## Known limits
 
 - Memory use is roughly 200 MB while clips are on, mostly the recorded minute and the graphics driver. It's about 60 MB with clips off.
 - The voice trigger is strict, so that talk and laughter don't save clips. It can miss you, especially with an accent, with noise, or in the middle of a sentence. If it keeps missing you, right-click the notch and pick **Voice trigger > Relaxed**, which clips by mistake more often.
-- Gmail, YouTube, calendar, DeepSeek, Plausible, DataFast and Dub are new and haven't been tested with real accounts yet.
+- Gmail, YouTube, calendar, DeepSeek, Plausible, DataFast and Dub are new, so expect a few rough edges.
 - Protected video, such as some streaming services, may be black in clips.
 - Join sounds, notifications and streams from Discord are recorded along with the voices.
 - *Everything I hear* follows Windows' default outputs. An app set to play somewhere else, other than Discord, is left out.
