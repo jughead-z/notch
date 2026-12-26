@@ -49,7 +49,7 @@ To remove it, first disconnect any services you connected (the **X** on their pa
 | `Alt+Tab` | switch windows, once **Notch and bar > New Alt+Tab** is on (it comes with the new bar). Use the arrows or the mouse to pick, `Esc` to leave |
 | Right-click the notch | settings, clips folder, start with Windows, quit |
 
-Messages come from Windows' own notifications. Notch shows them and forgets them: nothing is saved or sent. A small sound plays with each one. While Notch runs, Windows' own notifications stay quiet: no pop-up and no sound, through Windows' Focus assist, which goes back to how you had it when Notch closes. Alarms still ring, and everything is still in Windows' own list. Turn any of this off, or hide what messages say, under **Messages** in the right-click menu.
+Messages come from Windows' own notifications. Notch shows them and forgets them: nothing is saved or sent. The list behind the clock is Windows' own list, so what you clear there is gone from Windows too. A small sound plays with each one. While Notch runs, Windows' own notifications stay quiet: no pop-up and no sound, through Windows' Focus assist, which goes back to how you had it when Notch closes. Alarms still ring, and everything is still in Windows' own list. Turn any of this off, or hide what messages say, under **Messages** in the right-click menu.
 
 The new Alt+Tab has to listen for its keys, because Windows keeps them for itself. It ignores all other keys, saves nothing, and stops listening during fullscreen games.
 
@@ -63,7 +63,7 @@ Right-click the notch and pick **Notch and bar > New bar instead of Windows' one
 |---|---|
 | Click the Start button | see your pinned apps, recent files and all your apps, or type to search. It also does sums (`48 * 12`) and units (`5 km to miles`) |
 | Click the network icon | open quick settings: Wi-Fi, Bluetooth, sound output, brightness, volume, dark mode, screenshot and more |
-| Click the clock | open the calendar: the month, and what's on each day once you connect yours. Scroll to change the month |
+| Click the clock | open the calendar: the month, and what's on each day once you connect yours. Scroll to change the month. **Earlier notifications** at the bottom lists what came in: click one to open its app, or clear them |
 | Click the speaker | open the sound mixer: drag a slider, scroll on it, or click an app's icon to mute it |
 | Click the small arrow | see the small icons of apps in the background |
 | Right-click an app | pin it, move it, or close its windows |
