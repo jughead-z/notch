@@ -70,7 +70,7 @@ Right-click the notch and pick **Notch and bar > New bar instead of Windows' one
 |---|---|
 | Click the Start button | see your pinned apps, recent files and all your apps, or type to search. It also does sums (`48 * 12`) and units (`5 km to miles`) |
 | Click the network icon | open quick settings: Wi-Fi, Bluetooth, sound output, brightness, volume, dark mode, screenshot and more |
-| Click the clock | open the calendar: the month, and what's on each day once you connect yours. Scroll to change the month. **Earlier notifications** at the bottom lists what came in: click one to open its app, or clear them |
+| Click the clock | open the calendar: the month on the left, that day's plans on the right. **+** adds an event, a click on one changes or deletes it, and Kuppo reminds you in the notch. The gear lists your calendars. Scroll to change the month. **Earlier notifications** at the bottom lists what came in: click one to open its app, or clear them |
 | Click the speaker | open the sound mixer: drag a slider, scroll on it, or click an app's icon to mute it |
 | Click the small arrow | see the small icons of apps in the background |
 | Right-click an app | pin it, move it, or close its windows |
@@ -88,7 +88,7 @@ Open the notch and pick a tab. Right-click it and open **Widgets** to hide the o
 | Time | timer, focus (Pomodoro), stopwatch, countdowns, break reminders, world clocks, week, progress |
 | Day | to-dos, notes, clipboard list, calendar, screen time, timeline |
 | Tools | app search, screenshot, colour picker, units, currency, recent files, storage, recycle bin, wallpaper |
-| AI | Claude plan limits, Claude Code tokens, Codex, DeepSeek, and shortcuts to Cursor, Gemini, Grok, GLM and OpenCode |
+| AI | Claude plan limits, Claude Code tokens, Codex, DeepSeek, and shortcuts to Cursor, Gemini, Grok, GLM and OpenCode. **Add or remove** under All limits picks what shows there |
 | Online | GitHub, Gmail, YouTube, Plausible, DataFast, Dub, and shortcuts to X, Instagram and Search Console |
 
 ## Clips and privacy
@@ -96,7 +96,7 @@ Open the notch and pick a tab. Right-click it and open **Widgets** to hide the o
 - **You choose the sound in clips.** *Discord only* records the people you're with, evened out so quiet friends can be heard, and leaves out games, music and other apps. It works with the Discord desktop app. *Everything I hear* records all apps. Switch any time by right-clicking the notch.
 - **Your microphone is never recorded.** If the voice trigger is on, the microphone is open so Windows' built-in offline speech engine can listen for the phrase. The sound is not stored or sent anywhere.
 - **The last minute lives in memory** and reaches your disk only when you save a clip.
-- **Offline until you connect something.** Widgets that use the internet (currency, calendar, GitHub, Gmail, YouTube, DeepSeek, Plausible, DataFast, Dub) are off at first. Each one contacts only its own service, and only while the notch is open on a page that shows it, or when you open the calendar on the bottom bar. Your keys are kept in Windows Credential Manager.
+- **Offline until you connect something.** Widgets that use the internet (currency, calendar, GitHub, Gmail, YouTube, DeepSeek, Plausible, DataFast, Dub) are off at first. Each one contacts only its own service, and only while the notch is open on a page that shows it, or when you open the calendar on the bottom bar. Events you add are saved on this PC only. Your keys are kept in Windows Credential Manager.
 - **The clipboard list lives in memory** and is gone when Notch closes, except for text you choose to keep. It skips what password managers mark as private.
 - **Widgets keep their data on your PC**, in `%APPDATA%\Notch`. Screen time is off until you turn it on, and stores app names and times only, for a week.
 - A small log (`%TEMP%\notch.log`) holds errors, the name of the microphone in use, matches or near misses for the voice phrase, and how loud each clip's sound was. Never other speech.
