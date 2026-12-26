@@ -21,6 +21,7 @@ A Mac-style notch for Windows, with a glass bar to match. The notch sits at the 
 - **Widgets:** timers, to-dos, calendar, app search, AI limits, GitHub and more, in small tabs.
 - **A new bottom bar, if you want it:** floating glass pills in place of the Windows taskbar, with its own Start menu.
 - **New messages** slide into the notch with the sender and the text. Click one to open its app. During fullscreen games they wait until you're done.
+- **Answer right there.** When Claude Code asks something or wants to run a command, the question and its buttons appear in the notch. Buttons in other apps' notifications can show up too, where the app allows it.
 - **Alt+Tab with live pictures** of your windows, if you want it.
 - **Clipboard list:** what you copied lately, one click away. It's off until you turn it on.
 - **Sound mixer:** a volume slider and mute button for each app, so you can turn the game down and keep your friends loud.
@@ -35,7 +36,7 @@ A Mac-style notch for Windows, with a glass bar to match. The notch sits at the 
 
 The file isn't signed, so Windows may say "Windows protected your PC". If you trust it, choose **More info**, then **Run anyway**.
 
-To remove it, first disconnect any services you connected (the **X** on their page), which also removes their keys. Then untick **Start with Windows**, choose **Quit Notch**, and delete the file and the folder `%APPDATA%\Notch`.
+To remove it, first turn off **Answer Claude Code here** if you use it, and disconnect any services you connected (the **X** on their page), which also removes their keys. Then untick **Start with Windows**, choose **Quit Notch**, and delete the file and the folder `%APPDATA%\Notch`.
 
 ## Using it
 
@@ -46,10 +47,16 @@ To remove it, first disconnect any services you connected (the **X** on their pa
 | `Ctrl+Alt+X` | open the clipboard list, once it is turned on |
 | Say **"notch clip it"** | save a clip, hands-free (at most once a minute). Say it on its own, not in the middle of a sentence |
 | Point at a message | keep it on screen; click the **X** to put it away |
+| Click a button in a message | answer it. If you do nothing, you can still answer in the app itself |
 | `Alt+Tab` | switch windows, once **Notch and bar > New Alt+Tab** is on (it comes with the new bar). Use the arrows or the mouse to pick, `Esc` to leave |
 | Right-click the notch | settings, clips folder, start with Windows, quit |
 
 Messages come from Windows' own notifications. Notch shows them and forgets them: nothing is saved or sent. The list behind the clock is Windows' own list, so what you clear there is gone from Windows too. A small sound plays with each one. While Notch runs, Windows' own notifications stay quiet: no pop-up and no sound, through Windows' Focus assist, which goes back to how you had it when Notch closes. Alarms still ring, and everything is still in Windows' own list. Turn any of this off, or hide what messages say, under **Messages** in the right-click menu.
+
+**Answer Claude Code here** and **Show their buttons** are off until you turn them on under **Messages**.
+
+- *Claude Code:* this adds a small helper to Claude Code's settings (`~/.claude/settings.json`), after saving a copy next to it, and takes it out again when you turn it off. You get Claude's questions, its requests to run or change something, and, in the Claude desktop app, the buttons at the end of a task. Nothing is ever allowed without your click, and what's too long to show in full can only be allowed in Claude. Questions stay for 90 seconds and never leave your PC.
+- *Other apps:* Windows doesn't hand out these buttons, so Notch reads them from the file where Windows keeps your notifications, without changing it. Some apps only listen to Windows itself, and notifications you type a reply into can't be answered here. Those show without buttons, and a click opens the app as before.
 
 The new Alt+Tab has to listen for its keys, because Windows keeps them for itself. It ignores all other keys, saves nothing, and stops listening during fullscreen games.
 
